@@ -4,10 +4,10 @@ N  scientists
 | Greek                             | Alchemists                                                       | Dalton                      | Thomson                              | Rutherford           | Bohr                     | de Broglie                        | Heisenberg                                           |
 | --------------------------------- | ---------------------------------------------------------------- | --------------------------- | ------------------------------------ | -------------------- | ------------------------ | --------------------------------- | ---------------------------------------------------- |
 | Idea of atom -solid + indivisible | Symbols for substances, believed could transform metal into gold | Elements consisted of atoms | Plum pudding model (pudding+ plum -) | Nucleus              | Electrons orbit          | Electrons are waves, not particle | It is impossible to know location and velocity of e- |
-|                                   |                                                                  | O                           | ![[Plum Pudding.png]]                | ![[I dont know.png]] | ![[Bohr-Rutherford.png]] |                                   |                                                      |
+|                                   |                                                                  | O                           | ![[English/images/images/Plum Pudding.png]]                | ![[English/images/images/I dont know.png]] | ![[English/images/images/Bohr-Rutherford.png]] |                                   |                                                      |
 # H emission spectrum
 Line spectrum produced when excited electrons in hydrogen atoms fall from higher energy levels to lower, releasing photons of specific wavelengths
-![[H emission soectrum.png]]
+![[English/images/images/H emission soectrum.png]]
 # Quantum Numbers
 [[9.14.26 Quantum Mechanical Wave Model]]
 n= energy level
@@ -46,7 +46,7 @@ square bracket closest noble gas[zzz]()
 (I forget energy level after xenon so yeah replace with right)
 
 # Energy level diagram
-![[Energy config.png]]![[Energy lvl diagram copper.png]]
+![[English/images/images/Energy config.png]]![[English/images/images/Energy lvl diagram copper.png]]
 - Remember diff up when higher energy
 - REMEMBER LABEL!!!!
 - be consistent
@@ -125,7 +125,7 @@ affected by ionic radius and charge
 - Subtract electrons used
 - Place every atom on the bondings
 - Any extra go on central
-![[Lewis Dot H2O.png]]
+![[English/images/images/Lewis Dot H2O.png]]
 # Formal charge
 $FC = Ve^- -unbonded.e^- - bonding. e^-/2$
 # VSEPR
@@ -159,7 +159,7 @@ $FC = Ve^- -unbonded.e^- - bonding. e^-/2$
 | ----------- | ---------------- | ----------------- | ----------------- | ----------------- |
 | Bond angle  | 109.5            | 120               | 120               | 120               |
 | VESPR shape | Tetrahedral      | Trigonal planar   | Trigonal Planar   | Trigonal planar   |
-| diagram     | ![[Diamond.png]] | ![[Graphite.png]] | ![[Graphene.png]] | ![[Fullrene.png]] |
+| diagram     | ![[English/images/images/Diamond.png]] | ![[English/images/images/Graphite.png]] | ![[English/images/images/Graphene.png]] | ![[English/images/images/Fullrene.png]] |
 # Metallic Bonding
 - Crystalline solid
 - Lattice formation

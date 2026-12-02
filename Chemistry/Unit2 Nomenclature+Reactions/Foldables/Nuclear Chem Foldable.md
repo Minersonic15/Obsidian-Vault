@@ -8,9 +8,9 @@ weighted average that reflects both mass of element and proportions it naturally
 - $$atomic mass = (massOfIsotope * relativeAbundance) + (massOfIsotope * relativeAbundance)$$
 # Half life
 - Time taken for radioactivity of a isotope to fall to half its original value
--![[Half Life graph.png]]
+-![[English/images/images/Half Life graph.png]]
 Half life 2:
-	![[Halflife2.png|700]]
+	![[English/images/images/Halflife2.png|700]]
 # Types of particles
 
 | Type           | Symbol                     |
