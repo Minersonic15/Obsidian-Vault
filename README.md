@@ -17,7 +17,7 @@ The individual classes/subjects have their own directories, and in them are fold
 - You should be able to see and read the notes as you wish. If something doesn't make sense or is written weirdly, let me know. These notes aren't the best at times, I'm kinda a dumbass lowk but should be fine mostly
 
 - Oh yes, the "Zimages" directory is just were i keep my images, don't go in there. or else.
-- 	i **WILL** destroy you if you do, and i will know. good luck.
+- h	i **WILL** destroy you if you do, and i will know. good luck.
 # Issues
 **As mentioned, if anything isn't understandable or written weird, just tell me, but this section will cover some known issues/problems**
 - Although GitHub uses Markdown files, some things are specific to Obsidian and don't work right on GitHub.
