@@ -10,6 +10,7 @@
  - SPH3UB (gr 11 IB physics)
  - SCH3UB (gr 11 IB chem)
  - ENG3UB (gr 11 IB English)
+
 The individual classes/subjects have their own directories, and in them are folders for individual units
 	(When further grades/classes of same subject are reached, more directories will be formed to separate)
 
