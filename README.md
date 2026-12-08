@@ -19,6 +19,7 @@ The individual classes/subjects have their own directories, and in them are fold
 
 - Oh yes, the "Zimages" directory is just were i keep my images, don't go in there. or else.
 -	i **WILL** destroy you if you do, and i will know. good luck.
+  
 # Issues
 **As mentioned, if anything isn't understandable or written weird, just tell me, but this section will cover some known issues/problems**
 - Although GitHub uses Markdown files, some things are specific to Obsidian and don't work right on GitHub.
@@ -35,7 +36,10 @@ The individual classes/subjects have their own directories, and in them are fold
 2. Download Zip
 3. unzip the downloaded file
 4. on Obsidian press "Open folder as vault" and open the folder of my repo
-
+# push.sh
+- It be just a script I wrote to push the whole folder to here.
+- I mapped it to Super+O which is cool
+- Doesn't really matter for anyone else. unless you want the script or someone
 If you decided to read this, very cool thank you have a good day
 Enjoy the excellently written notes
 - - -
