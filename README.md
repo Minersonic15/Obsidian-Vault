@@ -1,4 +1,4 @@
-**If anyone asks me for notes, you will likely be sent here. Read this file if you wish, or don't. it doesn't matter. but it'll help if confused**
+h **If anyone asks me for notes, you will likely be sent here. Read this file if you wish, or don't. it doesn't matter. but it'll help if confused**
 - Skip to README or issues section for direct help
 # preface
 **Obsidian is a note taking software which uses raw markdown files**
