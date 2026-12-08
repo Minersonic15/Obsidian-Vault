@@ -1,0 +1,266 @@
+{
+  "main": {
+    "id": "350183b04cdb2f62",
+    "type": "split",
+    "children": [
+      {
+        "id": "5a4582a05b451cb5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "65c0bf809fe63bfc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chemistry/Unit4 Acids and Bases and stuff ig/12.7.26 Making Solutions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12.7.26 Making Solutions"
+            }
+          },
+          {
+            "id": "07d8317416a1b8c4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Physics/Unit5 waves/12.7.26 Sound waves and Intensity of Sound.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12.7.26 Sound waves and Intensity of Sound"
+            }
+          },
+          {
+            "id": "8469fb638dd3d093",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Chemistry/Unit4 Acids and Bases and stuff ig/12.4.26 Concentration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "12.4.26 Concentration"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e0ba269ab8322a95",
+    "type": "split",
+    "children": [
+      {
+        "id": "925cbc8839f952a4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "70e774112ce2f2e8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a9d032aaa8a1a583",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "[\"tags\"]",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1a55bd10c7c18413",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "fdc55ed393fa4764",
+    "type": "split",
+    "children": [
+      {
+        "id": "93d4319e3cc5c546",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69faa7ed454f96eb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f82414369b96ef4d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "c0bb09a49a2cdd4d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "460fa9b6008bca75",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "0d5ef32889b58541",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "65c0bf809fe63bfc",
+  "lastOpenFiles": [
+    "Chemistry/Unit4 Acids and Bases and stuff ig/12.4.26 Concentration.md",
+    "Chemistry/Unit4 Acids and Bases and stuff ig/12.7.26 Making Solutions.md",
+    "Physics/Unit5 waves/12.4.26 Properties of Travelling Waves.md",
+    "Physics/Unit5 waves/12.7.26 Sound waves and Intensity of Sound.md",
+    "Chemistry/Unit4 Acids and Bases and stuff ig/12.2.26 Solutions.md",
+    "README.md",
+    "Physics/Unit5 waves/11.30.26 Intro to Waves.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/10.19.26 Reactions note 2.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/Chemical Reactions Foldable.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/10.16.26 Synthesis and Decomposition reactions.md",
+    "Physics/Unit3 Dynamics/10.22.26 Friction.md",
+    "images/hi.canvas",
+    "Chemistry/Unit2 Nomenclature+Reactions/10.9.26 Covalent Compounds.md",
+    "English/10.20.26 Relationship between Macbeth and Banquo.md",
+    "Physics/Unit3 Dynamics/10.16.26 Newtons Laws.md",
+    "Physics/Unit3 Dynamics/10.15.26 Net Force.md",
+    "Physics/Unit3 Dynamics/10.13.26 Intro to forces.md",
+    "Physics/Unit3 Dynamics/10.20.26 Applying Newtons Laws.md",
+    "Physics/Unit2 Kinematics/10.2.26  Equations of Motion.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/10.14.26 Balancing.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/10.8.26 Ionic Nomenclature.md",
+    "Physics/Unit2 Kinematics/10.4.26 Free Fall.md",
+    "Physics/Unit2 Kinematics/10.1.26 Velocity vs Time Graphs.md",
+    "Physics/Unit2 Kinematics/9.30.26 Graphs of Motion.md",
+    "Physics/Unit2 Kinematics/9.29.26 Intro to motion.md",
+    "Physics/Unit2 Kinematics/9.22.26 The Component Method.md",
+    "Physics/Unit2 Kinematics/9.21.26 Vectors and Scalars.md",
+    "images/Mr Freebody and sherman.png",
+    "Physics/Unit3 Dynamics",
+    "images/H emission soectrum.png",
+    "images/Energy lvl diagram copper.png",
+    "images/Energy config.png",
+    "Pasted image 20261009011129.png",
+    "Chemistry/Unit2 Nomenclature+Reactions",
+    "images/LewisSF4.png",
+    "images/Lewis Dot H2O.png",
+    "images/vsepr PCl5.png",
+    "images/LewisDotH2o.png",
+    "images/VSEPR NH3.png",
+    "Chemistry/Unit1 Atomic structure/Quiz2",
+    "Chemistry/Unit1 Atomic structure/Quiz1",
+    "Untitled 1.base",
+    "Untitled.base",
+    "Physics/Unit2 Kinematics",
+    "Physics/Vectors and Scalars",
+    "Physics/Unit2",
+    "images"
+  ]
+}
