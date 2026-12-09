@@ -8,45 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8469fb638dd3d093",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "7d11ec42c70eedf9",
+            "id": "1320d98d3f7b461a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Physics/Unit5 waves/12.8.26 Interference and reflection of waves.md",
+                "file": "Chemistry/Unit4 Acids and Bases and stuff ig/12.9.26 Strength of Acids or Bases.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12.8.26 Interference and reflection of waves"
-            }
-          },
-          {
-            "id": "d3e993e07421f045",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Chemistry/Unit4 Acids and Bases and stuff ig/12.8.26 Acids and Bases.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "12.8.26 Acids and Bases"
+              "title": "12.9.26 Strength of Acids or Bases"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -210,13 +185,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "d3e993e07421f045",
+  "active": "1320d98d3f7b461a",
   "lastOpenFiles": [
-    "Chemistry/Unit2 Nomenclature+Reactions/10.19.26 Reactions note 2.md",
+    "Chemistry/Unit4 Acids and Bases and stuff ig/12.4.26 Concentration.md",
+    "Chemistry/Unit4 Acids and Bases and stuff ig/12.9.26 Strength of Acids or Bases.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/Foldables/Nuclear Chem Foldable.md",
+    "Chemistry/Unit2 Nomenclature+Reactions/Nuclear Chem Foldable.md",
     "Chemistry/Unit4 Acids and Bases and stuff ig/12.8.26 Acids and Bases.md",
+    "Physics/Unit5 waves/12.9.26 Doppler Effect.md",
+    "Physics/Unit5 waves/12.8.26 Interference and reflection of waves.md",
+    "Physics/Unit5 waves/11.30.26 Intro to Waves.md",
+    "Physics/Unit5 waves/12.4.26 Properties of Travelling Waves.md",
+    "Physics/Unit5 waves/12.7.26 Sound waves and Intensity of Sound.md",
+    "Physics/Unit2 Kinematics/9.29.26 Intro to motion.md",
+    "Physics/Unit2 Kinematics/9.22.26 The Component Method.md",
+    "h.md",
+    "Zimages/Doppler Effect.png",
+    "Chemistry/Unit2 Nomenclature+Reactions/10.19.26 Reactions note 2.md",
     "README.md",
     "Chemistry/Unit4 Acids and Bases and stuff ig/12.7.26 Making Solutions.md",
-    "Chemistry/Unit4 Acids and Bases and stuff ig/12.4.26 Concentration.md",
     "Chemistry/Unit4 Acids and Bases and stuff ig/12.2.26 Solutions.md",
     "Chemistry/Unit4 Acids and Bases and stuff ig/11.27.26 Molarity.md",
     "Chemistry/Unit2 Nomenclature+Reactions/10.14.26 Balancing.md",
@@ -227,18 +214,7 @@
     "Chemistry/Unit2 Nomenclature+Reactions/10.27.26 Isotopes + atomic mass.md",
     "Chemistry/Unit2 Nomenclature+Reactions/Chemical Reactions Foldable.md",
     "Chemistry/Unit1 Atomic structure/9.29.26 Lewis Diagrams.md",
-    "Chemistry/Unit1 Atomic structure/9.28.26 Chemical Bonding.md",
-    "Physics/Unit5 waves/12.8.26 Interference and reflection of waves.md",
-    "Physics/Unit5 waves/12.4.26 Properties of Travelling Waves.md",
-    "Physics/Unit5 waves/12.7.26 Sound waves and Intensity of Sound.md",
-    "Physics/Unit5 waves/11.30.26 Intro to Waves.md",
-    "Physics/Unit3 Dynamics/10.22.26 Friction.md",
     "images/hi.canvas",
-    "English/10.20.26 Relationship between Macbeth and Banquo.md",
-    "Physics/Unit3 Dynamics/10.16.26 Newtons Laws.md",
-    "Physics/Unit3 Dynamics/10.15.26 Net Force.md",
-    "Physics/Unit3 Dynamics/10.13.26 Intro to forces.md",
-    "Physics/Unit3 Dynamics/10.20.26 Applying Newtons Laws.md",
     "images/Mr Freebody and sherman.png",
     "Physics/Unit3 Dynamics",
     "images/H emission soectrum.png",
@@ -250,7 +226,6 @@
     "images/Lewis Dot H2O.png",
     "images/vsepr PCl5.png",
     "images/LewisDotH2o.png",
-    "images/VSEPR NH3.png",
     "Chemistry/Unit1 Atomic structure/Quiz2",
     "Chemistry/Unit1 Atomic structure/Quiz1",
     "Untitled 1.base",
