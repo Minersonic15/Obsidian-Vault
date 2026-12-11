@@ -1,5 +1,5 @@
 # Binary Ionic Compounds
-[[10.8.26 Ionic Nomenclature]]
+[[10.08.26 Ionic Nomenclature]]
 - Criss-cross rule
 	- Write symbols of 2 elements (metal first)
 	- Place valence of each element on top of each symbol
@@ -36,7 +36,7 @@
 | -1       | -      | "ite   | ClO2-   | Chlorite     |
 | -2       | "hypo" | "ite"  | ClO-    | Hypochlorite |
 # Covalent Compounds
-[[10.9.26 Covalent Compounds]] n
+[[10.09.26 Covalent Compounds]] n
 
 | Number | Prefix |
 | ------ | ------ |
@@ -55,7 +55,7 @@ If first element is singular, don't put Mono
 - If second element is oxygen, remove A or O before oxide
 - Do not reduce subscripts, keep number given
 # Oxyacids
-[[10.9.26 Covalent Compounds]]
+[[10.09.26 Covalent Compounds]]
 When enough hydrogen is added to balance charge of polyatomic ion with oxygen, the ion is converted to acid using criss-cross rule
 - "-ic acids"
 	- Ions that end in "ate"

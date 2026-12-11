@@ -1,8 +1,8 @@
  # Mole Calcs:
-Mole Map!!! [[11.3.26 Moles]]
+Mole Map!!! [[11.03.26 Moles]]
 
 # Formulas
-Steps [[11.9.26 Molecular Formula]] [[11.6.26 Determining chemical formula from percentage composition]] [[11.5.26 Percent composition]]
+Steps [[11.09.26 Molecular Formula]] [[11.06.26 Determining chemical formula from percentage composition]] [[11.05.26 Percent composition]]
 
 # Stoichiometry
 - Explain what limit/excess is [[11.19.26 Limiting Reactions]]

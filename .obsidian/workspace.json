@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chemistry/Unit4 Acids and Bases and stuff ig/12.8.26 Acids and Bases.md",
+                "file": "Physics/Unit5 waves/12.07.26 Sound waves and Intensity of Sound.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12.8.26 Acids and Bases"
+              "title": "12.07.26 Sound waves and Intensity of Sound"
             }
           },
           {
@@ -55,16 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Chemistry/Unit4 Acids and Bases and stuff ig/12.09.26 Strength of Acids or Bases.md",
+                "file": "Chemistry/Unit1 Atomic structure/09.16.26 Ions.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "12.09.26 Strength of Acids or Bases"
+              "title": "09.16.26 Ions"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -228,37 +228,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "a0dd4d46919ab1f9",
+  "active": "70e774112ce2f2e8",
   "lastOpenFiles": [
-    "Chemistry/Unit4 Acids and Bases and stuff ig/12.08.26 Acids and Bases.md",
-    "Chemistry/Unit4 Acids and Bases and stuff ig/12.07.26 Making Solutions.md",
-    "Chemistry/Unit4 Acids and Bases and stuff ig/12.02.26 Solutions.md",
+    "Physics/Unit5 waves/12.04.26 Properties of Travelling Waves.md",
+    "Physics/Unit4 Energy/11.06.26 work.md",
+    "Physics/Unit4 Energy/10.04.26 Energy and Energy transformations.md",
+    "Physics/Unit2 Kinematics/10.04.26 Free Fall.md",
+    "Physics/Unit2 Kinematics/10.02.26  Equations of Motion.md",
+    "Physics/Unit2 Kinematics/10.01.26 Velocity vs Time Graphs.md",
+    "Physics/Unit2 Kinematics/09.30.26 Graphs of Motion.md",
+    "Physics/Unit2 Kinematics/09.29.26 Intro to motion.md",
+    "Physics/Unit2 Kinematics/09.22.26 The Component Method.md",
+    "Physics/Unit2 Kinematics/09.21.26 Vectors and Scalars.md",
+    "Physics/Unit1/09.17.26 Rearranging formulas Quadratic formula, trigonometry.md",
+    "Physics/Unit1/09.16.26 Order of Magnitude and Rounding.md",
+    "Physics/Unit1/09.15.26 Types of Errors, Accuracy and Precision.md",
+    "Physics/Unit1/09.10.26 Significant Figures and Scientific Notation.md",
+    "Physics/Unit1/09.09.26 Units and Conversions.md",
+    "Chemistry/Unit1 Atomic structure/09.30.26 Intermolecular Forces.md",
+    "Chemistry/Unit1 Atomic structure/09.29.26 Lewis Diagrams.md",
+    "Chemistry/Unit1 Atomic structure/09.28.26 Chemical Bonding.md",
+    "Chemistry/Unit1 Atomic structure/09.25.26 Separation Techniques + Chromatography.md",
+    "Chemistry/Unit1 Atomic structure/09.25.26 Atomic Notation.md",
+    "Chemistry/Unit1 Atomic structure/09.24.26 Metallic Bonding.md",
+    "Chemistry/Unit1 Atomic structure/09.17.26 Periodicity.md",
+    "Chemistry/Unit1 Atomic structure/09.16.26 Ions.md",
     "Chemistry/Unit4 Acids and Bases and stuff ig/12.11.26 Indicators + Titration.md",
-    "Chemistry/Unit4 Acids and Bases and stuff ig/12.04.26 Concentration.md",
-    "Chemistry/Unit4 Acids and Bases and stuff ig/11.27.26 Molarity.md",
-    "Chemistry/Unit4 Acids and Bases and stuff ig/12.09.26 Strength of Acids or Bases.md",
-    "Physics/Unit5 waves/12.10.26 Standing Waves and Harmonics.md",
-    "English/11.16.26 Gregor Samsa Sacrifice.md",
+    "Chemistry/Unit1 Atomic structure/09.15.26 Principles and Rules.md",
+    "Chemistry/Unit1 Atomic structure/09.14.26 Quantum Mechanical Wave Model.md",
     "Zimages/hi.canvas",
     "English/images/hi.canvas",
-    "Chemistry/Unit2 Nomenclature+Reactions/Foldables/Nuclear Chem Foldable.md",
-    "Chemistry/Unit2 Nomenclature+Reactions/Nuclear Chem Foldable.md",
-    "Physics/Unit5 waves/12.9.26 Doppler Effect.md",
-    "Physics/Unit5 waves/12.8.26 Interference and reflection of waves.md",
-    "Physics/Unit5 waves/11.30.26 Intro to Waves.md",
-    "Physics/Unit5 waves/12.4.26 Properties of Travelling Waves.md",
-    "Physics/Unit5 waves/12.7.26 Sound waves and Intensity of Sound.md",
-    "Physics/Unit2 Kinematics/9.29.26 Intro to motion.md",
-    "Physics/Unit2 Kinematics/9.22.26 The Component Method.md",
-    "h.md",
     "Zimages/Doppler Effect.png",
-    "Chemistry/Unit2 Nomenclature+Reactions/10.19.26 Reactions note 2.md",
-    "README.md",
-    "Chemistry/Unit2 Nomenclature+Reactions/10.14.26 Balancing.md",
-    "Chemistry/Unit2 Nomenclature+Reactions/10.9.26 Covalent Compounds.md",
-    "Chemistry/Unit2 Nomenclature+Reactions/10.16.26 Synthesis and Decomposition reactions.md",
-    "Chemistry/Unit1 Atomic structure/9.30.26 Intermolecular Forces.md",
-    "Chemistry/Unit1 Atomic structure/9.16.26 Ions.md",
     "images/hi.canvas",
     "images/Mr Freebody and sherman.png",
     "Physics/Unit3 Dynamics",

@@ -1,5 +1,5 @@
 N  scientists
-[[9.11.26 History]]
+[[09.11.26 History]]
 
 | Greek                             | Alchemists                                                       | Dalton                      | Thomson                              | Rutherford           | Bohr                     | de Broglie                        | Heisenberg                                           |
 | --------------------------------- | ---------------------------------------------------------------- | --------------------------- | ------------------------------------ | -------------------- | ------------------------ | --------------------------------- | ---------------------------------------------------- |
@@ -9,7 +9,7 @@ N  scientists
 Line spectrum produced when excited electrons in hydrogen atoms fall from higher energy levels to lower, releasing photons of specific wavelengths
 ![[English/images/images/H emission soectrum.png]]
 # Quantum Numbers
-[[9.14.26 Quantum Mechanical Wave Model]]
+[[09.14.26 Quantum Mechanical Wave Model]]
 n= energy level
 - Like **2**s, **3**p
 l=orbital type
@@ -22,7 +22,7 @@ ml = Orbital orientation
 ms=spin
 - +1/2 or -1/2
 # Principles/rules
-[[9.15.26 Principles and Rules]]
+[[09.15.26 Principles and Rules]]
 Aufbau  principle
 - Electrons go to the lowest orbital available first
 Pauli exclusion principle
@@ -51,7 +51,7 @@ square bracket closest noble gas[zzz]()
 - REMEMBER LABEL!!!!
 - be consistent
 # EXCEPTIONS  (shooteth me)
-[[9.16.26 Ions]]
+[[09.16.26 Ions]]
 Completely filled sublevels are more stable than partly filled
 - Half filled more stable than partial
 - Electrons will do anything to get them lowest energy state
@@ -63,7 +63,7 @@ if in 3d, remove from 4s
 **REMEMBER CATION IS LOST AND ANION IS GAINEd**
 
 # Trends
-[[9.17.26 Periodicity]]
+[[09.17.26 Periodicity]]
 - Atomic radius
 	- Increases down a group  (top-bottom)
 	- Decreases across a period (left-right)
@@ -85,7 +85,7 @@ if in 3d, remove from 4s
 	- Sodium/Magnesium oxides make bases, while the nonmetal oxides make acid
 
 # Lattice enthalpy
-[[9.24.26 Metallic Bonding]]'
+[[09.24.26 Metallic Bonding]]'
 Crystal lattice struct
 standard enthalpy charge that occurs on formation of gaseous ions from one solid lattice
 strength of ionic bond
@@ -94,7 +94,7 @@ increases as force of attraction increases
 affected by ionic radius and charge
 [[10.4.26 Bonding Type and Properties]]
 # Ionic bond
-[[9.28.26 Chemical Bonding]]
+[[09.28.26 Chemical Bonding]]
 - Complete transfer of electrons
 - Metal + nonmetal
 - Metals low IE and EA
@@ -112,12 +112,12 @@ affected by ionic radius and charge
 - Acceptor:
 	- has space to accept
 # Resonance
-[[9.24.26 Metallic Bonding]]
+[[09.24.26 Metallic Bonding]]
 - Delocalization of electrons
 - If a double bond can be moved around a structure
 - More of ts, more stable
 # Lewis structures
-[[9.29.26 Lewis Diagrams]]
+[[09.29.26 Lewis Diagrams]]
 - Determine num of valence, add charge
 - Draw skeleton structure
 	- atoms across central atom
@@ -144,7 +144,7 @@ $FC = Ve^- -unbonded.e^- - bonding. e^-/2$
 | octohedral           | AX6   | 6   | octahedral       |
  
 # Intermolecular forces
-[[9.30.26 Intermolecular Forces]]
+[[09.30.26 Intermolecular Forces]]
 
 |          | Van Der Waal (London Force)                                                                      | Dipole-Dipole Forces                     | Hydrogen Bonds     | Ion-Dipole Foces    |     |
 | -------- | ------------------------------------------------------------------------------------------------ | ---------------------------------------- | ------------------ | ------------------- | --- |
