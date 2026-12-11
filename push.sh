@@ -2,5 +2,5 @@
 
 cd ~/Obsidian-Vault-main/
 git add .
-git commit -m "order should be corrected for all notes"
-git push -u origin main --force
+git commit -m "hi"
+git push -u origin main
